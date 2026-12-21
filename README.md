@@ -1,0 +1,1 @@
+# My progress of learning web development through "The Odin Project" website
